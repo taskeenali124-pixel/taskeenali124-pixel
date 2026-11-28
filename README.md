@@ -1,3 +1,4 @@
+
 # Hi, I'm Taskeen Ali 👋
 
 ### 💻 BS Computer Science Student | Aspiring Full Stack Developer
@@ -51,7 +52,6 @@ Aspire Group of Colleges, Qila Didar Singh
 ### 📜 Certifications & Training
 
 - JavaScript Full Stack Development (MEAN/MERN) – NAVTTC, Prism Lab.
-- Information Technology Specialist – JavaScript (Certiport / Pearson VUE), January 2026.
 
 ### 📫 Connect With Me
 
@@ -62,4 +62,3 @@ Aspire Group of Colleges, Qila Didar Singh
 ---
 
 ⭐ *Always Learning | Building | Growing*
-
